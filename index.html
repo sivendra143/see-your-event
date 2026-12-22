@@ -27,7 +27,8 @@
 
   /* hero */
   .hero { color: #fff; justify-content: flex-end; }
-  .hero .bg { position: absolute; inset: 0; background: url('https://www.ahstatic.com/photos/7535_sw_00_p_1024x768.jpg') center/cover; }
+  /* Photo: Novotel Visakhapatnam Varun Beach, courtesy of Accor (accorhotels.com), used in a demo built for the hotel. Local copy so the page cannot be broken by a third-party CDN change. */
+  .hero .bg { position: absolute; inset: 0; background: url('assets/novotel-7535-sw.jpg') center/cover; }
   .hero .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,24,35,.55) 0%, rgba(15,24,35,.12) 40%, rgba(15,24,35,.88) 80%, #0f1823 100%); }
   .hero .content { position: relative; padding: 28px 24px 34px; }
   .eyebrow { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-l); font-weight: 600; }
@@ -261,7 +262,7 @@
 const VENUES = [
   { name: "Nautica", cap: 120, style: "private hall",
     facts: "Up to 120 guests - inside Novotel Visakhapatnam Varun Beach, Beach Road",
-    real: "https://www.ahstatic.com/photos/7535_sm_00_p_1024x768.jpg",
+    real: "assets/novotel-7535-sm.jpg",
     setup: { wedding: "Round tables for close family, a small floral stage, and a private dining layout.",
              birthday: "Banquet rounds with a cake table centre-stage and space for games.",
              corporate: "Theatre or boardroom seating with stage, screen and a tea-coffee counter.",
@@ -277,7 +278,7 @@ const VENUES = [
     img: (o, d) => `grand pillar-free hotel convention hall decorated for ${o}, ${d}, stage, chandeliers, wide angle, no people, no text` },
   { name: "Seaside lawns", cap: 4000, style: "open-air by the Bay of Bengal",
     facts: "Two outdoor venues by the Bay of Bengal - weddings of up to 4,000 guests",
-    real: "https://www.ahstatic.com/photos/7535_sw_00_p_1024x768.jpg",
+    real: "assets/novotel-7535-sw.jpg",
     setup: { wedding: "A mandap facing the sea, string-lit dining rows on the lawn, and a welcome arch at the entrance.",
              birthday: "An open-air stage with fairy lights, games area, and live counters by the sea breeze.",
              corporate: "An open-air stage with relaxed lounge seating and live counters along the lawn.",
